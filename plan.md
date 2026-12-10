@@ -68,8 +68,8 @@ The document inventory and its references may change during the documentation cl
 *Last updated: 2026-12-10*
 
 - **Phases 0-5:** Complete. Their outcomes are summarized below.
-- **Phase 6:** The product catalog v1 is complete under [ADR-0089](adrs/ADR-0089-adopt-product-catalog-v1-baseline.md). Its freeze and two high-level user decisions (the final milestone and the minimum simulation facilities) form step 0 of Phase 7.
-- **Next:** Phase 7, starting with its entry decisions and the catalog freeze.
+- **Phase 6:** The product catalog v1 is complete under [ADR-0089](adrs/ADR-0089-adopt-product-catalog-v1-baseline.md). The final milestone ([ADR-0090](adrs/ADR-0090-first-population-final-milestone.md)) and the minimum simulation facilities ([ADR-0091](adrs/ADR-0091-required-simulation-satellites.md)) are decided.
+- **Next:** Phase 6A: confirm the 300-hour target and fill content gaps in game Phases 2-4. The catalog freeze is its exit gate; Phase 7 starts after it.
 - **Documentation cleanup (2026-12-10):**
   - Reports, the coverage ledger, and the migration map moved to [reports/](reports/README.md).
   - [Infrastructure](infrastructure.md) was split into [support systems](infrastructure-support-systems.md) and [construction materials](infrastructure-construction-materials.md).
@@ -110,17 +110,17 @@ These deferrals were set in Phases 2-5. They bind later phases. The ADRs hold th
 | Rail and machine tiers | [ADR-0073](adrs/ADR-0073-core-electric-only-rail.md)-[ADR-0075](adrs/ADR-0075-capability-based-machine-family-tiering.md) | Powered-rail adapter: grid accounting, safe stopping, automatic resumption, saves, and performance | Implementation |
 | Technical packaging | [ADR-0069](adrs/ADR-0069-target-factorio-2-1-base-game.md), [Technical Architecture](technical-architecture.md) | Performance benchmarks. No Core path may depend on an extension or external mod. | Implementation |
 | World generation | [ADR-0005](adrs/ADR-0005-map-scale-and-discovery-distances.md), [ADR-0061](adrs/ADR-0061-select-phase-2-molybdenite-rhenium-feed.md), [ADR-0062](adrs/ADR-0062-select-phase-2-niobium-tin-bridge-feeds.md), [Map and World Generation](map-world-generation.md) | Distances, placement, and a starting-area package. Selected access deadlines remain binding. | Map validation |
-| Endgame milestone | [Endgame Vision](endgame-vision.md), [ADR-0089](adrs/ADR-0089-adopt-product-catalog-v1-baseline.md) | Final milestone (win, staged commissioning, or sandbox), the rocket chain's scope, and the minimum simulation facilities | Phase 7 step 0 (user decision) |
+| Endgame milestone | [Endgame Vision](endgame-vision.md), [ADR-0089](adrs/ADR-0089-adopt-product-catalog-v1-baseline.md) | Milestone selected in [ADR-0090](adrs/ADR-0090-first-population-final-milestone.md). Satellites selected in [ADR-0091](adrs/ADR-0091-required-simulation-satellites.md). Population threshold, run rates, and satellite scaling remain. | Phases 7-8 |
 
 ### Phase 6 — Complete the Product Catalog
 
-**Status: Complete as catalog v1 (2026-12-10).** The freeze happens in Phase 7 step 0.
+**Status: Complete as catalog v1 (2026-12-10).** The freeze is the [Phase 6A](#phase-6a--confirm-the-300-hour-target-and-fill-era-gaps) exit gate.
 
 The location, schema, and granularity rules are selected under [ADR-0088](adrs/ADR-0088-establish-product-catalog-location-and-schema.md), and the catalog lives in [catalog/](catalog/README.md). [ADR-0089](adrs/ADR-0089-adopt-product-catalog-v1-baseline.md) adopts the v1 baseline. It has 853 entries, of which 681 are Core new products: 61 in Phase 1, 510 in Phase 2, 89 in Phase 3, and 21 in Phase 4. `tools/catalog-check.ps1` reports 0 errors, cycles, unresolved references, or orphans, and a maximum chain depth of 24.
 
 The complexity and playtime check is in the [Phase 5 gap analysis](reports/phase-5-gap-analysis.md#phase-6-catalog-update-2026-12-10). It finds breadth and depth suitable for about 300 hours, unconfirmed until recipe quantities exist.
 
-**Open high-level decisions:** The final milestone and the minimum simulation facilities moved to [Phase 7 step 0](#phase-7--complete-the-recipe-tree).
+**High-level decisions:** The final milestone and the minimum simulation facilities were decided in [Phase 7 step 0](#phase-7--complete-the-recipe-tree). After them, Core new products are 680 (88 in Phase 3).
 
 Product-level open items are listed at the end of each catalog section.
 
@@ -139,25 +139,45 @@ Product-level open items are listed at the end of each catalog section.
 
 **Exit criteria:** Every mandatory catalog entry has a role, source, and consumer or terminal purpose; no confirmed coverage requirement is left without a product representation.
 
-**Checkpoint and gate:** Freeze the catalog version before assigning detailed recipe quantities. Changes after this gate must identify affected recipes and research.
+**Checkpoint and gate:** Freeze the catalog version before assigning detailed recipe quantities. The freeze now follows Phase 6A. Changes after it must identify affected recipes and research.
+
+### Phase 6A — Confirm the 300-Hour Target and Fill Era Gaps
+
+**Status: Not started.** Added on 2026-12-10 at the user's request: confirm the target before recipe work.
+
+**Objective:** Show, with a stated model, that the catalog supports a playthrough of about 300 hours at the intended complexity. Fill content gaps in game Phases 2-4 where it does not.
+
+**Prerequisites:** Phase 6 catalog v1 as amended by [ADR-0090](adrs/ADR-0090-first-population-final-milestone.md) and [ADR-0091](adrs/ADR-0091-required-simulation-satellites.md). The [Phase 5 gap analysis](reports/phase-5-gap-analysis.md#300-hour-target-assessment) is the starting evidence.
+
+**Work:**
+1. **Time budget.** Set target hours with tolerances for each era (Phase 1: 30-40, Phase 2: 180-200, Phases 3-4: 70-100), for each of the six domain journeys, and for each major milestone: first Core, Core Level 2, Core Level 3, and the First Population run. State the player profile: an experienced Factorio 2.1 player with a named reference modset.
+2. **Playtime model.** Assign provisional, budget-level quantities: order-of-magnitude raw demand per milestone, research cost per tier, and building counts. These are not final recipes. Convert them into estimated hours per era and milestone, and separate necessary repetition from engineering decisions. Record the model in `reports/`, with a tool if needed.
+3. **Gap fill in game Phases 2-4.** Where an era or domain falls below its budget, or relies mainly on repetition, add decision content rather than bigger numbers. Examples: Phase 3 domain T3 journeys with real route choices, Core Level 2 work with its own logistics problems, and meaningful Phase 4 power choices. Where Phase 2 is over budget or hard to follow, simplify or give each domain journey a visible payoff. Record each gap fill as a catalog amendment, with an ADR when significant. `tools/catalog-check.ps1` must stay clean.
+4. **Representative slices.** Trace representative player journeys through all three eras as paper-timed slices: actions, builds, estimated time, and payoff. Check comprehension and abandonment risks as well as completion time. In-game timed slices need a playable build, so they remain a validation step after implementation.
+
+**Outputs:** Time budget, playtime-model report, slice walkthroughs, gap-fill catalog amendments and ADRs, and an updated 300-hour assessment.
+
+**Exit criteria:** Each era's modeled estimate is within its budget tolerance, and the total is about 300 hours. No era relies mainly on repetition. Every gap fill is recorded in the catalog, with an ADR when significant.
+
+**Checkpoint and gate:** The user accepts the 300-hour confirmation. Then the catalog freeze (former step 0c) closes this phase, and Phase 7 may begin.
 
 ### Phase 7 — Complete the Recipe Tree
 
 **Objective:** Connect every approved product to its production process.
 
-**Status: Not started.** Step 0 is next.
+**Status: Not started.** Blocked by Phase 6A. Step 0a and 0b are done.
 
-**Prerequisites:** Phase 6 catalog v1 ([ADR-0089](adrs/ADR-0089-adopt-product-catalog-v1-baseline.md)).
+**Prerequisites:** Phase 6A complete and the catalog frozen ([ADR-0089](adrs/ADR-0089-adopt-product-catalog-v1-baseline.md) as amended).
 
 **Step 0 — Entry decisions and catalog freeze (user):** These are the only user decisions needed before recipe work. Record each one in its own ADR, then update [Endgame Vision](endgame-vision.md), the catalog, and [ADR-0089](adrs/ADR-0089-adopt-product-catalog-v1-baseline.md)'s status.
 
 | # | Decision | Options | Catalog impact |
 |---|---|---|---|
-| 0a | Final milestone | Win condition, staged commissioning, or sandbox | Whether the rocket silo, rocket part, satellite, and space science pack (now provisionally `E`) become Core; whether a terminal win product is needed. |
-| 0b | Minimum simulation facilities | Which planetary simulation facilities the milestone requires | Which Phase 3/4 facilities and inputs are mandatory. Phase 4 has no mandatory items today. |
-| 0c | Catalog freeze | Approve v1 as amended by 0a and 0b | Freezes product IDs. Later changes must name the affected recipes and research. |
+| 0a | Final milestone | **Done:** First Population run under [ADR-0090](adrs/ADR-0090-first-population-final-milestone.md) | The rocket chain becomes Core through an orbital survey satellite. At least one Phase 4 power route is required. The general-physics model becomes an extension. |
+| 0b | Minimum simulation facilities | **Done:** compute, memory, and observation satellites under [ADR-0091](adrs/ADR-0091-required-simulation-satellites.md) | The three satellite buildings become mandatory. Growth scales with compute and memory. No forced distance. Domain labs give an optional bonus. |
+| 0c | Catalog freeze | **Moved** to the [Phase 6A](#phase-6a--confirm-the-300-hour-target-and-fill-era-gaps) exit gate | Freezes product IDs after the gap fill. Later changes must name the affected recipes and research. |
 
-Optionally review the delegated selections in ADR-0089 at the same time; any reversal becomes a new ADR. Recipe work begins after 0c; `tools/catalog-check.ps1` must still pass after the amendments.
+Optionally review the delegated selections in ADR-0089 at the same time; any reversal becomes a new ADR. Recipe work begins after the Phase 6A freeze; `tools/catalog-check.ps1` must still pass after the amendments.
 
 **Work:**
 - Define inputs, outputs, quantities, machine/process family, phase, prerequisites, and coproducts for each recipe.
@@ -220,6 +240,7 @@ Optionally review the delegated selections in ADR-0089 at the same time; any rev
 | Align infrastructure and all other buildable/usable outputs | 4 |
 | Establish complete coverage before detailed lists | 5 |
 | Enumerate products from mineral feeds through research ingredients | 6 |
+| Confirm the 300-hour target and fill era content gaps | 6A |
 | Define production processes and recipe dependencies | 7 |
 | Define research ingredients, technologies, and unlocks | 8 |
 | Verify end-to-end consistency and preserve decision history | 9 |

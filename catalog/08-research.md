@@ -22,7 +22,7 @@ of its own domain plus one new, real distinguishing capability input.
 | RES-004 | Chemical science pack | Research | VR | 1 | M | CMP-412, CMP-012, CHM-134 | Vanilla blue pack; last Phase 1 pack and entry to Phase 2. [research] [ADR-0070] | — |
 | RES-005 | Production science pack | Research | VM | 2 | M | BLD-032, USE-058, BLD-529 | Vanilla purple pack, ingredients unchanged; gated to Phase 2 with the utility pack. [research] [ADR-0070] | — |
 | RES-006 | Utility science pack | Research | VM | 2 | M | CMP-015, CMP-414, CMP-409 | Vanilla yellow pack moved to Phase 2 by the microcontroller processing unit. [research] [ADR-0070] | — |
-| RES-007 | Space science pack | Research | VR | 2 | E | USE-065 | Vanilla satellite-launch pack for retained launch capability and infinite research; no victory role. [research] [ADR-0069] | — |
+| RES-007 | Orbital survey record | Research | VR | 3 | M | USE-065 | Replaces the space science pack: survey data returned by a satellite launch for the planetary survey dataset. [research] [ADR-0090] | RES-050 |
 
 ## Superconductivity domain packs
 
@@ -100,10 +100,10 @@ of its own domain plus one new, real distinguishing capability input.
 
 | ID | Name | Class | Scope | Phase | Req | Inputs | Role | Consumers |
 |---|---|---|---|---|---|---|---|---|
-| RES-050 | Planetary survey dataset | Research | Core | 3 | M | CMP-038, CMP-063, CMP-069, CMP-054 | Magnetic, radiometric, and spectral assay survey for the planetary model; Core input. [research] | — |
+| RES-050 | Planetary survey dataset | Research | Core | 3 | M | CMP-038, CMP-063, CMP-069, CMP-054, RES-007 | Orbital, magnetic, radiometric, and spectral assay survey for the planetary model; Core input. [research] [ADR-0090] | — |
 | RES-051 | Industrial process dataset | Research | Core | 3 | M | CMP-038, CMP-016, CMP-070 | Logged plant operating data for the industrial model; Core input. [research] | — |
-| RES-052 | Emergent-behavior dataset | Research | Core | 3 | M | CMP-067, CMP-038 | Archived population runs for the Level 2 information-based model; Core input. [research] | — |
-| RES-053 | Extreme-energy experiment dataset | Research | Core | 3 | O | CMP-038, CMP-078, CMP-075 | Calibrated extreme-energy facility records for the general-physics model toward Phase 4. [research] [ADR-0018] | — |
+| RES-052 | Emergent-behavior dataset | Research | Core | 3 | M | CMP-067, CMP-038 | Archived population runs; sustained Core input for the First Population run. [research] [ADR-0090] | — |
+| RES-053 | Extreme-energy experiment dataset | Research | Ext | 3 | E | CMP-038, CMP-078, CMP-075 | Calibrated extreme-energy records for a general-physics model; extension only, outside Core progression under ADR-0090. [research] [ADR-0018] [ADR-0090] | — |
 
 ## Open product decisions
 
@@ -125,14 +125,13 @@ of its own domain plus one new, real distinguishing capability input.
   recipes in Phase 1. Production and utility packs keep vanilla ingredients but move to Phase 2
   (processing unit and lead-acid battery are Phase 2). Overhauling pack recipes with Prometheus
   intermediates is left to Phase 7 under ADR-0070.
-- **Space science pack.** Kept as an optional vanilla launch pack for infinite research,
-  because launch capability is retained and no second victory is selected. It could become
-  extension-only if launch is dropped.
+- **Orbital survey record.** Replaces the space science pack under ADR-0090 and feeds the
+  Planetary survey dataset. Mapping vanilla infinite research, which used space science, is a
+  Phase 8 task.
 - **Datasets and findings.** Four dataset items follow the endgame-vision model stages.
   Model findings unlock technologies directly and are not items. The Emergent-behavior dataset
-  depends on the open Core Level 2 gate. The Extreme-energy dataset is optional because the
-  extreme-energy routes and the Level 3 gate are open. No separate Phase 4 research item is
-  defined.
+  depends on the open Core Level 2 gate. The Extreme-energy dataset is extension scope because ADR-0090 drops the
+  general-physics model from Core. No separate Phase 4 research item is defined.
 - **No conventional-pack inputs to domain packs.** Domain packs are made in domain facilities
   from instruments, samples, and bridge products. They run beside conventional packs in labs
   in Phase 2 and feed the Core in Phase 3.

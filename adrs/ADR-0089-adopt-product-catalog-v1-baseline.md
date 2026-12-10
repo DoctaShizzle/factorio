@@ -1,6 +1,6 @@
 # ADR-0089: Adopt the Product Catalog v1 Baseline
 
-*Status: Accepted under user delegation; the freeze and open decisions are Phase 7 step 0 in [plan.md](../plan.md#phase-7--complete-the-recipe-tree)*
+*Status: Accepted under user delegation; open decisions settled by ADR-0090 and ADR-0091; the freeze is the Phase 6A exit gate in [plan.md](../plan.md#phase-6a--confirm-the-300-hour-target-and-fill-era-gaps)*
 *Decision date: 2026-12-10*
 *Last updated: 2026-12-10*
 

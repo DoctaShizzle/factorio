@@ -1,11 +1,11 @@
 # Endgame Vision — Distributed Planetary Computing
 
 *For: Project Prometheus Factorio Overhaul*  
-*Status: Draft — the planetary simulation network is the endgame direction; the first Core construction gate is accepted in [ADR-0017](adrs/ADR-0017-phase-2-core-and-bridge-prerequisites.md), while higher Core stages, facilities, and the final milestone remain proposals.*
-*Last updated: 2026-11-16*
+*Status: Draft — the planetary simulation network is the endgame direction; the first Core construction gate is accepted in [ADR-0017](adrs/ADR-0017-phase-2-core-and-bridge-prerequisites.md), the final milestone is the First Population run under [ADR-0090](adrs/ADR-0090-first-population-final-milestone.md); higher Core stage contents and facilities remain proposals.*
+*Last updated: 2026-12-10*
 
 Related documents: [Mod Overview](mod-overview.md), [Intermediate Products](intermediate-products.md), [Infrastructure](infrastructure.md), [Power System](power-system.md), and [Research and Progression](research-progression.md) for simulation-gated research mechanics.
-Related ADRs: [ADR-0009](adrs/ADR-0009-endgame-assembly-proposals.md), [ADR-0011](adrs/ADR-0011-hawking-radiation-endgame-generator.md), [ADR-0017](adrs/ADR-0017-phase-2-core-and-bridge-prerequisites.md), [ADR-0020](adrs/ADR-0020-seven-distinct-domain-pack-tiers.md), [ADR-0022](adrs/ADR-0022-phase-2-bridge-mappings-and-core-dependencies.md), [ADR-0025](adrs/ADR-0025-phase-2-cpu-supply-and-superconducting-core-compute.md), [ADR-0026](adrs/ADR-0026-phase-2-contemporary-semiconductor-capability.md), [ADR-0027](adrs/ADR-0027-phase-2-contemporary-chipmaking-material-stack.md), [ADR-0028](adrs/ADR-0028-phase-2-core-cpu-material-dependencies.md), [ADR-0029](adrs/ADR-0029-phase-2-semiconductor-mineral-feed-families.md), and [ADR-0037](adrs/ADR-0037-defer-array-neutron-reference-material.md) for the deferred neutron-reference material selection and pre-Core constraints.
+Related ADRs: [ADR-0009](adrs/ADR-0009-endgame-assembly-proposals.md), [ADR-0011](adrs/ADR-0011-hawking-radiation-endgame-generator.md), [ADR-0017](adrs/ADR-0017-phase-2-core-and-bridge-prerequisites.md), [ADR-0020](adrs/ADR-0020-seven-distinct-domain-pack-tiers.md), [ADR-0022](adrs/ADR-0022-phase-2-bridge-mappings-and-core-dependencies.md), [ADR-0025](adrs/ADR-0025-phase-2-cpu-supply-and-superconducting-core-compute.md), [ADR-0026](adrs/ADR-0026-phase-2-contemporary-semiconductor-capability.md), [ADR-0027](adrs/ADR-0027-phase-2-contemporary-chipmaking-material-stack.md), [ADR-0028](adrs/ADR-0028-phase-2-core-cpu-material-dependencies.md), [ADR-0029](adrs/ADR-0029-phase-2-semiconductor-mineral-feed-families.md), [ADR-0090](adrs/ADR-0090-first-population-final-milestone.md) for the final milestone, and [ADR-0037](adrs/ADR-0037-defer-array-neutron-reference-material.md) for the deferred neutron-reference material selection and pre-Core constraints.
 
 The selected first-Core alignment and research-pack boundaries are in [ADR-0076](adrs/ADR-0076-invar-mechanical-first-core-alignment.md) and [ADR-0077](adrs/ADR-0077-domain-packs-not-array-construction-inputs.md).
 
@@ -79,7 +79,7 @@ The following Core tier progression is a candidate:
 |------|-------------|---------------------|
 | **Activation (T1)** | Basic coordination of 6 domain inputs | Thermal Frame + conventional CPU-based Computation Cluster + Calibration Reference Frame (with Unified Metrology Array mounted) |
 | **Level 2** | Higher-fidelity models, accelerated discovery | Quantum-state enhancement module + memory expansion + Integration Bus upgrade for faster satellite communication |
-| **Level 3 / Final Milestone** | General-physics discovery unlock | Multi-domain synthesis components — fully integrated across all facilities; Calibration Reference can model phenomena beyond known physics |
+| **Level 3 / Final Milestone** | Information-based model online; hosts the First Population run | Multi-domain synthesis components — fully integrated across all facilities |
 
 The Core and its peripheral facilities may be built and upgraded in stages. The draft favors an overlapping, gradual handoff across Core Levels 1–3 rather than an abrupt switch, with domain labs changing from research-pack production to Model Calibration sub-facilities ("simulation trainers") that improve fidelity and efficiency. These roles remain proposals. Each stage could require complex products from several parts of the factory while keeping most compute and memory physically distributed.
 
@@ -113,9 +113,24 @@ The network's modeling capability evolves through stages as more domains are und
 | Planetary model | Geology, resources, major physical systems | Survey results plus operating data from real production chains |
 | Industrial model | Extraction, refining, power, chemistry, and logistics as interacting systems | Industrial process data from operational factories |
 | Information-based model | Populations of information-formed entities that perceive, decide, and act within the modeled world | Planetary/industrial model results plus behavioral datasets |
-| General-physical model (possible final extension) | Broader physical laws beyond the planet | Advanced physics experiments, extreme-energy facility data |
+| General-physical model (extension only) | Broader physical laws beyond the planet | Advanced physics experiments, extreme-energy facility data |
+
+The planetary model also uses orbital survey records returned by satellite launches. The general-physical model is outside Core progression under ADR-0090.
 
 These are scope candidates for what the simulation network grows to model. The exact sequence, dependency between stages, and which infrastructure changes occur at each transition remain open — they should be designed alongside the research-progression document so that physical infrastructure milestones align with research gates.
+
+## Final Milestone: First Population
+
+Selected under [ADR-0090](adrs/ADR-0090-first-population-final-milestone.md):
+
+- After Core Level 3 is commissioned, its information-based model hosts a population, shown on a population meter.
+- The population grows only while the network sustains the run's compute, power, and population-dataset throughput. A shortfall stalls growth without erasing progress.
+- The run's power demand requires at least one Phase 4 route: the Hawking engine, the cross-universe exergy tap, or p-¹¹B fusion.
+- Reaching the population threshold is the game's victory. Play then continues as a plain sandbox.
+- The base-game rocket launches an orbital survey satellite in Phase 3. There is no launch victory.
+- The run requires at least one compute campus node, memory archive module, and regional observation facility under [ADR-0091](adrs/ADR-0091-required-simulation-satellites.md). Observation facilities produce the datasets. Growth scales with connected compute and memory. Satellites connect by integration bus with no forced distance. Domain labs give an optional calibration bonus.
+
+The threshold, growth rates, run inputs, and launch cadence are set in Phases 7-8.
 
 ## Candidate Network Requirements
 
@@ -152,10 +167,8 @@ Specific material recipes belong in the [Intermediate Products](intermediate-pro
 - Which post-activation Core level should introduce Josephson/SFQ compute?
 - **First-Core alignment supply:** The Invar mechanical assembly is selected under ADR-0076, with pentlandite nickel and electric-furnace alloying under [ADR-0083](adrs/ADR-0083-select-pentlandite-nickel-route-for-invar.md); exact product form, equipment, recipe, and gate remain open.
 - Are additional Core Levels 2–3, their pack totals, and the proposed post-activation role of domain labs part of the final progression? The first-Core gate remains selected.
-- Is there a single final milestone, or a staged set of regional commissioning goals?
-- How much of the compute network must be physically distributed to make the spatial requirement meaningful without becoming arbitrary busywork?
+- What integration-bus capacity or range, and what satellite power and cooling, make distribution meaningful without busywork? The no-forced-distance rule is selected under ADR-0091.
 - What are the power, cooling, and network constraints, and which are core versus optional optimization?
 - What is the endgame's intended playtime contribution within the broader 300+ hour overhaul ambition?
-- Does completing the planetary digital twin end the game, or unlock further gameplay?
 
-Resolve which milestones and victory or continued-sandbox capabilities are required before the Phase 5 coverage gate; Phase 3 may mark affected gap recommendations as needing a decision. Exact presentation and later Core-level research gates can follow in their owning design phases. Do not treat the proposed general-physics discovery, a secondary launch victory, or any candidate facility input as selected merely to complete coverage.
+Exact presentation and later Core-level research gates follow in their owning design phases. Do not treat any candidate facility input as selected merely to complete coverage.

@@ -101,4 +101,6 @@ ADRs preserve significant decision history separately from current-state design 
 | [ADR-0086](ADR-0086-select-zirconium-hafnium-separation-chemistry.md) | Select Zirconium-Hafnium Separation and Metal Chemistry | Accepted under user delegation; balances open |
 | [ADR-0087](ADR-0087-select-tokamak-deuterium-startup-and-tritium-breeding.md) | Select Tokamak Deuterium Startup and Lithium-Blanket Tritium Breeding | Accepted under user delegation; breeding ratios and balance open |
 | [ADR-0088](ADR-0088-establish-product-catalog-location-and-schema.md) | Establish the Product Catalog Location, Schema, and Granularity Rules | Accepted under user delegation |
-| [ADR-0089](ADR-0089-adopt-product-catalog-v1-baseline.md) | Adopt the Product Catalog v1 Baseline | Accepted under user delegation; freeze awaits user approval |
+| [ADR-0089](ADR-0089-adopt-product-catalog-v1-baseline.md) | Adopt the Product Catalog v1 Baseline | Accepted under user delegation; rocket scope amended by ADR-0090 |
+| [ADR-0090](ADR-0090-first-population-final-milestone.md) | Select the First Population Run as the Final Milestone | Accepted |
+| [ADR-0091](ADR-0091-required-simulation-satellites.md) | Require Compute, Memory, and Observation Satellites for the First Population Run | Accepted |

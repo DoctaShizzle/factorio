@@ -121,8 +121,8 @@ fuels are in `03-chemicals.md`; concrete paving is in `04b-components-mechanical
 
 | ID | Name | Class | Scope | Phase | Req | Inputs | Role | Consumers |
 |---|---|---|---|---|---|---|---|---|
-| USE-064 | Rocket part | Manufactured | VR | 2 | E | CMP-409, CHM-075, CMP-015 | Base-game rocket section assembled and consumed in the rocket silo. [terminal] | — |
-| USE-065 | Satellite | Usable | VM | 2 | E | CMP-409, CMP-046, CMP-021, BLD-576, CMP-015, CHM-075 | Base-game rocket payload; PV modules and LFP batteries replace solar panels and accumulators. [terminal] | RES-007 |
+| USE-064 | Rocket part | Manufactured | VR | 3 | M | CMP-409, CHM-075, CMP-015 | Base-game rocket section assembled and consumed in the rocket silo to launch the survey satellite. [terminal] [ADR-0090] | — |
+| USE-065 | Orbital survey satellite | Usable | VM | 3 | M | CMP-409, CMP-046, CMP-021, BLD-576, CMP-015, CHM-075 | Base-game satellite repurposed as an orbital survey payload; a launch returns an orbital survey record. PV modules and LFP batteries replace solar panels and accumulators. [ADR-0090] | RES-007 |
 
 ## Open product decisions
 
@@ -152,8 +152,7 @@ fuels are in `03-chemicals.md`; concrete paving is in `04b-components-mechanical
   limits, is deferred to Phase 7.
 - **Landfill.** Bauxite residue (Phase 2) is listed as a `~` return input so Phase 1 landfill stays
   valid. Whether red mud needs a neutralization or dewatering step before landfill is open.
-- **Launch payloads.** Rocket part and satellite are listed because Rocket fuel and Low density
-  structure need their base-game consumers. Whether the launch is mandatory, its phase, and space
-  science scope belong to `08-research.md` and are open.
+- **Launch payloads.** Selected under ADR-0090: the rocket launches a mandatory Phase 3 orbital
+  survey satellite. Launch cadence and payload recipe are open for Phase 7.
 - **Military science ingredients.** Piercing rounds and grenades are marked `O`; if
   `08-research.md` keeps the vanilla military science pack as mandatory, they should become `M`.

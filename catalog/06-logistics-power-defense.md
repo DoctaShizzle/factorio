@@ -124,7 +124,7 @@ and coolants are not listed unless they are an initial working-fluid charge.
 | BLD-573 | Artillery turret | Constructable | VR | 2 | O | MAT-083, CMP-403, CMP-400, CMP-012 | Long-range fixed artillery. [family: Artillery turret] [ADR-0071] | — |
 | BLD-574 | Railgun turret | Constructable | Core | 2 | O | MAT-101, CMP-004, CMP-039, CMP-015, MAT-085, CMP-411 | Capacitor-fired electromagnetic launcher with beryllium-copper rails; very long line attack. [family: Railgun turret] [ADR-0015] [ADR-0071] | — |
 | BLD-575 | Plasma turret | Constructable | Core | 3 | O | CMP-059, CMP-004, CMP-008, MAT-056, CMP-452, CMP-077 | Magnetically confined plasma orb with large splash; heavy power draw. [family: Plasma turret] [ADR-0015] [ADR-0071] | — |
-| BLD-576 | Radar | Constructable | VR | 1 | O | CMP-011, CMP-400, MAT-033 | Map scanning and nearby reveal. [family: Radar] | USE-003, USE-004, USE-025, USE-065 |
+| BLD-576 | Radar | Constructable | VR | 1 | M | CMP-011, CMP-400, MAT-033 | Map scanning and nearby reveal. [family: Radar] | USE-003, USE-004, USE-025, USE-065 |
 
 ## Utility and circuit control
 

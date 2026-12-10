@@ -225,11 +225,11 @@ ingredients. Logistics, rail, storage, power, defense, and utility buildings are
 | BLD-147 | Quantum States Laboratory | Constructable | Core | 2 | M | CMP-062, CMP-452, CMP-407, MAT-136, CMP-449, CMP-016 | Produces Quantum States domain packs; bridge: cryogenic Ar-N2 mixture. [family: Quantum States Laboratory] [ADR-0022] | — |
 | BLD-148 | Planetary Simulation Core | Constructable | Core | 2 | M | CMP-088, CMP-089, CMP-090, CMP-016, CMP-404, CMP-402, CMP-408 | First Core activation with mounted Array; ends Phase 2. [family: Planetary Simulation Core] [ADR-0017] [ADR-0025] [ADR-0076] | BLD-149 |
 | BLD-149 | Planetary Simulation Core Level 2 | Constructable | Core | 3 | M | BLD-148, CMP-091, CMP-092, CMP-067 | Upgrade: SFQ enhancement, memory expansion, faster satellite bus. [family: Planetary Simulation Core] [ADR-0025] | BLD-150 |
-| BLD-150 | Planetary Simulation Core Level 3 | Constructable | Core | 3 | M | BLD-149, CMP-093 | Upgrade: multi-domain synthesis; candidate final milestone. [family: Planetary Simulation Core] [ADR-0009] | — |
-| BLD-151 | Compute campus node | Constructable | Core | 3 | O | CMP-090, CMP-091, CMP-436, CMP-404 | Satellite adding processor capacity over the integration bus. [family: Simulation satellite] | — |
-| BLD-152 | Memory archive module | Constructable | Core | 3 | O | CMP-067, CMP-091, CMP-436, CMP-404 | Satellite storing model states and results. [family: Simulation satellite] | — |
-| BLD-153 | Regional observation facility | Constructable | Core | 3 | O | CMP-078, CMP-054, CMP-053, CMP-016 | Satellite submitting measured datasets to the calibration frame. [family: Simulation satellite] | — |
-| BLD-154 | Rocket silo | Constructable | VR | 2 | E | CMP-403, MAT-083, CMP-413, CMP-422, CMP-015 | Vanilla launch facility; launch products are extension scope, no second victory. [family: Rocket silo] | — |
+| BLD-150 | Planetary Simulation Core Level 3 | Constructable | Core | 3 | M | BLD-149, CMP-093 | Upgrade: multi-domain synthesis; hosts the information-based model and the First Population run, the final milestone. [family: Planetary Simulation Core] [ADR-0009] [ADR-0090] | — |
+| BLD-151 | Compute campus node | Constructable | Core | 3 | M | CMP-090, CMP-091, CMP-436, CMP-404 | Satellite adding processor capacity over the integration bus; at least one is required, and more speed First Population growth. [family: Simulation satellite] [ADR-0091] | — |
+| BLD-152 | Memory archive module | Constructable | Core | 3 | M | CMP-067, CMP-091, CMP-436, CMP-404 | Satellite storing model states and results; at least one is required, and more speed First Population growth. [family: Simulation satellite] [ADR-0091] | — |
+| BLD-153 | Regional observation facility | Constructable | Core | 3 | M | CMP-078, CMP-054, CMP-053, CMP-016 | Satellite that produces the model datasets and submits them to the calibration frame; required. [family: Simulation satellite] [ADR-0091] | — |
+| BLD-154 | Rocket silo | Constructable | VR | 3 | M | CMP-403, MAT-083, CMP-413, CMP-422, CMP-015 | Vanilla launch facility for the orbital survey satellite; no second victory. [family: Rocket silo] [ADR-0090] | — |
 
 ## Open product decisions
 
@@ -247,6 +247,6 @@ ingredients. Logistics, rail, storage, power, defense, and utility buildings are
   enrichment is optional.
 - Deep borehole drill (Phase 3) and Tier 3 polymineral deposit access; open-pit excavator not cataloged.
 - Cleanroom represented as an air-handling plant serving adjacent tools; the cleanliness mechanic is open.
-- Core Level 2/3 modeled as upgrade entities consuming the previous level; satellite necessity is open (Req O).
-- Rocket silo kept vanilla as Req E (launch products are extension scope per the coverage ledger).
+- Core Level 2/3 modeled as upgrade entities consuming the previous level; compute, memory, and observation satellites are required for the First Population run (ADR-0091).
+- Rocket silo is a mandatory Phase 3 vanilla-replaced building that launches the orbital survey satellite (ADR-0090).
 - Domain-lab construction bills are illustrative; bridge products are consumed by pack recipes in `08`.

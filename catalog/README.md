@@ -85,20 +85,20 @@ The check reports:
 ## Catalog Status
 
 Catalog v1 baseline under
-[ADR-0089](../adrs/ADR-0089-adopt-product-catalog-v1-baseline.md). The freeze
-for Phase 7 quantities awaits user approval. Each section file ends with an
+[ADR-0089](../adrs/ADR-0089-adopt-product-catalog-v1-baseline.md). It is amended by ADR-0090 and ADR-0091. The freeze
+follows Phase 6A in the plan, before Phase 7 quantities. Each section file ends with an
 `Open product decisions` list.
 
-### v1 counts (2026-12-10)
+### v1 counts (2026-12-10, after ADR-0090 and ADR-0091)
 
 | Measure | Count |
 |---|---:|
 | All entries | 853 |
-| Core new | 681 |
+| Core new | 680 |
 | Vanilla modified (VM) | 39 |
 | Vanilla retained (VR) | 127 |
-| Extension (Ext) | 6 |
-| Core mandatory / optional | 507 / 174 |
+| Extension (Ext) | 7 |
+| Core mandatory / optional | 519 / 161 |
 | Machine and equipment families tagged | 134 |
 | Placeable entities | 247 |
 | Maximum chain depth from feeds | 24 |
@@ -112,10 +112,10 @@ Core new products by class and phase:
 | Manufactured | 21 | 207 | 33 | 13 | 274 |
 | Constructable | 16 | 119 | 24 | 6 | 165 |
 | Usable | 0 | 5 | 2 | 1 | 8 |
-| Research | 0 | 24 | 22 | 0 | 46 |
-| **Total** | **61** | **510** | **89** | **21** | **681** |
+| Research | 0 | 24 | 21 | 0 | 45 |
+| **Total** | **61** | **510** | **88** | **21** | **680** |
 
 The validator reports 0 errors, 0 cycles, 0 unresolved references, and
-0 orphans. Its ten warnings are accepted alternative routes: magnetite,
-native sulfur, pyrite, halite, pig iron, blister copper, spodumene, and
-bastnaesite.
+0 orphans. Its eleven warnings are accepted alternative routes: magnetite,
+native sulfur, pyrite, halite, pig iron, blister copper, spodumene,
+bastnaesite, and flake graphite.

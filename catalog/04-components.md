@@ -44,10 +44,10 @@ until those sections exist, such entries show no consumer.
 | ID | Name | Class | Scope | Phase | Req | Inputs | Role | Consumers |
 |---|---|---|---|---|---|---|---|---|
 | CMP-017 | Lead-acid battery | Manufactured | Core | 2 | M | MAT-040, CHM-024, CHM-076 | Flooded lead-acid cell for robots, bot hubs, and personal batteries; main lead sink. [replaces: battery] | BLD-572, CMP-414, USE-043, USE-048 |
-| CMP-018 | LFP cathode material | Manufactured | Core | 2 | O | CHM-043, CHM-042 | Carbon-coated lithium iron phosphate powder from FePO4 and lithium carbonate. [ADR-0039] [ADR-0040] | CMP-020 |
-| CMP-019 | Battery separator film | Manufactured | Core | 2 | O | CHM-077, CHM-076 | Microporous polyolefin separator for LFP cells. [ADR-0039] | CMP-020 |
-| CMP-020 | LFP cell | Manufactured | Core | 2 | O | CMP-018, MAT-113, CMP-019, CHM-110, MAT-036, MAT-035 | Prismatic lithium iron phosphate cell with graphite anode. [ADR-0039] | CMP-021 |
-| CMP-021 | LFP battery module | Manufactured | Core | 2 | O | CMP-020, CMP-015, CMP-006, MAT-036 | Managed cell string for battery storage units and later mobile equipment. [ADR-0039] | BLD-561, USE-044, USE-065 |
+| CMP-018 | LFP cathode material | Manufactured | Core | 2 | M | CHM-043, CHM-042 | Carbon-coated lithium iron phosphate powder from FePO4 and lithium carbonate. [ADR-0039] [ADR-0040] | CMP-020 |
+| CMP-019 | Battery separator film | Manufactured | Core | 2 | M | CHM-077, CHM-076 | Microporous polyolefin separator for LFP cells. [ADR-0039] | CMP-020 |
+| CMP-020 | LFP cell | Manufactured | Core | 2 | M | CMP-018, MAT-113, CMP-019, CHM-110, MAT-036, MAT-035 | Prismatic lithium iron phosphate cell with graphite anode. [ADR-0039] | CMP-021 |
+| CMP-021 | LFP battery module | Manufactured | Core | 2 | M | CMP-020, CMP-015, CMP-006, MAT-036 | Managed cell string for battery storage units and later mobile equipment. [ADR-0039] | BLD-561, USE-044, USE-065 |
 
 ## Semiconductor front end and interconnect
 

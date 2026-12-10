@@ -161,7 +161,7 @@ rods, wire, and machined artifacts are components. Process routes follow
 | MAT-110 | Graphite electrode | Refined | Core | 2 | M | MAT-109, CHM-057 | Consumable arc-furnace electrode for silicon and ferroalloys. [ADR-0081] | MAT-067, MAT-090, MAT-091 |
 | MAT-111 | Prebaked carbon anode | Refined | Core | 2 | M | MAT-108, CHM-057 | Consumable Hall-Heroult anode. | MAT-036 |
 | MAT-112 | Purified graphite blank | Refined | Core | 2 | M | MAT-109, CHM-034 | Halogen-purified blank for {Calibration-grade graphite reference} and moderator use. [ADR-0079] [ADR-0081] | CMP-479, RES-032 |
-| MAT-113 | Battery-grade graphite | Refined | Core | 2 | O | MAT-109, MAT-016 | Spheroidized, coated graphite for LFP cell anodes. [ADR-0039] [ADR-0081] | CMP-020 |
+| MAT-113 | Battery-grade graphite | Refined | Core | 2 | M | MAT-109, MAT-016 | Spheroidized, coated graphite for LFP cell anodes. [ADR-0039] [ADR-0081] | CMP-020 |
 
 ## Ceramics, refractories, glass, and construction materials
 

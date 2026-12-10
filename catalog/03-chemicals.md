@@ -65,7 +65,7 @@ This section lists gases, water streams, acids, bases, salts, solvents, extracta
 | CHM-040 | Lithium sulfate solution | Manufactured | Core | 2 | O | MAT-013, CHM-024 | Acid-roast leach of spodumene; regional alternative lithium route [ADR-0040] | CHM-041, CHM-042 |
 | CHM-041 | Sodium sulfate liquor | Manufactured | Core | 2 | O | CHM-040, CHM-038 | [coproduct] of spodumene-route carbonation; Liquid Effluent Clarifier [disposal] [ADR-0035] | — |
 | CHM-042 | Lithium carbonate | Manufactured | Core | 2 | M | CHM-039, CHM-038, CHM-040 | Battery-grade lithium salt for LFP cathode, LiPF6, and breeder material [ADR-0039] | CHM-021, CHM-108, CMP-018, MAT-064 |
-| CHM-043 | Iron phosphate | Manufactured | Core | 2 | O | CHM-029, MAT-033, CHM-017 | Precipitated FePO4 precursor for LFP cathode powder [ADR-0039] | CMP-018 |
+| CHM-043 | Iron phosphate | Manufactured | Core | 2 | M | CHM-029, MAT-033, CHM-017 | Precipitated FePO4 precursor for LFP cathode powder [ADR-0039] | CMP-018 |
 | CHM-044 | Magnesium chloride | Manufactured | Core | 2 | O | CHM-114, CHM-115, MAT-042 | [coproduct] of Zr and Hf Kroll reduction; electrolysed back to {Magnesium} and chlorine [ADR-0086] | CHM-034, MAT-042 |
 | CHM-045 | Synthetic cryolite | Manufactured | Core | 2 | M | CHM-030, MAT-073, CHM-035 | Cryolite and aluminium fluoride bath makeup for Hall-Heroult cells | MAT-036 |
 | CHM-046 | Ferric chloride etchant | Manufactured | Core | 2 | M | MAT-033, CHM-034 | Copper etchant for printed circuit boards; chlorine sink | CMP-014, RES-022 |
@@ -101,8 +101,8 @@ This section lists gases, water streams, acids, bases, salts, solvents, extracta
 | CHM-071 | Vinyl acetate | Manufactured | Core | 2 | M | CHM-059, CHM-070, CHM-003 | Monomer for EVA encapsulant | CHM-085 |
 | CHM-072 | Acrylonitrile | Manufactured | Core | 3 | O | CHM-060, CHM-025, CHM-003 | Ammoxidation monomer for carbon-fibre precursor; HCN coproduct flared [disposal] | CHM-087 |
 | CHM-073 | Isopentane | Manufactured | Core | 3 | O | CHM-051 | Binary ORC working fluid for geothermal plants [terminal] [ADR-0018] | BLD-553 |
-| CHM-074 | Solid fuel | Usable | VM | 1 | O | CHM-053, CHM-052, CHM-050 | Processed dense burner fuel for boilers and vehicles [ADR-0019] | CHM-075 |
-| CHM-075 | Rocket fuel | Usable | VM | 1 | O | CHM-074, CHM-052 | High-density vehicle and rocket fuel | USE-064, USE-065 |
+| CHM-074 | Solid fuel | Usable | VM | 1 | M | CHM-053, CHM-052, CHM-050 | Processed dense burner fuel for boilers and vehicles [ADR-0019] | CHM-075 |
+| CHM-075 | Rocket fuel | Usable | VM | 1 | M | CHM-074, CHM-052 | High-density vehicle and rocket fuel | USE-064, USE-065 |
 
 ## Polymers, Resins, and Silicones
 
@@ -154,9 +154,9 @@ This section lists gases, water streams, acids, bases, salts, solvents, extracta
 
 | ID | Name | Class | Scope | Phase | Req | Inputs | Role | Consumers |
 |---|---|---|---|---|---|---|---|---|
-| CHM-108 | Lithium hexafluorophosphate | Manufactured | Core | 2 | O | CHM-042, CHM-030, CHM-029 | Electrolyte salt for LFP cells [ADR-0039] | CHM-110 |
-| CHM-109 | Carbonate electrolyte solvent | Manufactured | Core | 2 | O | CHM-059, CHM-003, CHM-014, CHM-064 | Ethylene and dimethyl carbonate blend; CO2 sink [ADR-0039] | CHM-110 |
-| CHM-110 | LFP battery electrolyte | Manufactured | Core | 2 | O | CHM-108, CHM-109 | Filled into LFP cells [ADR-0039] | CMP-020 |
+| CHM-108 | Lithium hexafluorophosphate | Manufactured | Core | 2 | M | CHM-042, CHM-030, CHM-029 | Electrolyte salt for LFP cells [ADR-0039] | CHM-110 |
+| CHM-109 | Carbonate electrolyte solvent | Manufactured | Core | 2 | M | CHM-059, CHM-003, CHM-014, CHM-064 | Ethylene and dimethyl carbonate blend; CO2 sink [ADR-0039] | CHM-110 |
+| CHM-110 | LFP battery electrolyte | Manufactured | Core | 2 | M | CHM-108, CHM-109 | Filled into LFP cells [ADR-0039] | CMP-020 |
 
 ## Extraction Reagents, Process Liquors, and Catalysts
 
