@@ -35,5 +35,5 @@ The selected low-expansion material provides a distinct precision-construction r
 ## Affected Design and Related Decisions
 
 - Design documents: [Endgame Vision](../endgame-vision.md), [Infrastructure](../infrastructure.md), [Intermediate Products](../intermediate-products.md), [Minerals and Refining](../minerals-and-refining.md), [Map and World Generation](../map-world-generation.md), and [Research and Progression](../research-progression.md).
-- Related ADRs: [ADR-0017](ADR-0017-phase-2-core-and-bridge-prerequisites.md), [ADR-0025](ADR-0025-phase-2-cpu-supply-and-superconducting-core-compute.md), and [ADR-0037](ADR-0037-defer-array-neutron-reference-material.md).
+- Related ADRs: [ADR-0017](ADR-0017-phase-2-core-and-bridge-prerequisites.md), [ADR-0025](ADR-0025-phase-2-cpu-supply-and-superconducting-core-compute.md), and [ADR-0079](ADR-0079-select-calibration-grade-graphite-array-neutron-reference.md).
 - Supersedes / superseded by: Resolves ADR-0025's open first-Core alignment mechanism and material family; its CPU and post-activation compute boundaries remain in force.

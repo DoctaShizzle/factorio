@@ -31,7 +31,7 @@ The arc: *"Starting from dirt and ore, layering process after process, until bui
 | Minerals & refining | Deposit classes, process templates, mineral recovery | [Minerals and Refining](minerals-and-refining.md) |
 | Chemistry | Industrial reactions, coproducts, catalysts | [Chemical Products and Processes](chemical-processes.md) |
 | Non-building products | Construction materials, components, fuels, vehicles, weapons and ammunition, personal equipment and modules, research ingredients, and endgame products | [Intermediate Products](intermediate-products.md) |
-| Infrastructure | Candidate placeable buildings, machine families, construction demands, and infrastructure categories | [Infrastructure](infrastructure.md) |
+| Infrastructure | Candidate placeable buildings, machine families, construction demands, and infrastructure categories | [Infrastructure](infrastructure.md), [support systems](infrastructure-support-systems.md), [construction materials](infrastructure-construction-materials.md) |
 | Power | Vanilla grid retained with compatible tiered poles; Phase 1 combustion, Phase 2 crystalline-silicon PV and LFP battery storage, Phase 2 uranium/thorium fission, and at least three selected routes in each of Phases 3 and 4 | [Power System](power-system.md) |
 | Endgame | Planetary simulation network; general-physics discovery is a candidate | [Endgame Vision](endgame-vision.md) |
 | Military | Pollution pressure, ammo chains, defense infrastructure | [Military System](military-system.md) |
@@ -68,4 +68,4 @@ Avoid: mandatory upgrades without new capability, arbitrary complexity, a single
 
 ## Status
 
-Phases 1–4 are complete, including the [Phase 3 gap analysis](gap-analysis-report-16-11-26.md) and [infrastructure alignment](infrastructure.md). Phase 5 coverage is next; see [plan.md](plan.md) for its inputs and gate. Detailed products, recipes, technologies, and implementation remain open.
+Phases 1–5 are complete, including the [Phase 3 gap analysis](reports/gap-analysis-report-16-11-26.md), [infrastructure alignment](infrastructure.md), and the Phase 5 [coverage ledger](reports/product-coverage-ledger.md) and [gap assessment](reports/phase-5-gap-analysis.md). Phase 6 produced the v1 [product catalog](catalog/README.md) (853 entries, 681 Core new products; [ADR-0089](adrs/ADR-0089-adopt-product-catalog-v1-baseline.md)); its freeze for Phase 7 awaits user approval. See [plan.md](plan.md) for gates and [reports/](reports/README.md) for evidence. Recipes, technologies, and implementation remain open.

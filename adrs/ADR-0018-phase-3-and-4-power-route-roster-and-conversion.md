@@ -1,10 +1,10 @@
 # ADR-0018: Select Phase 3/4 Power Routes and Non-Steam Conversion
 
-*Status: Accepted*
+*Status: Accepted; Phase 4 stellar-solar route partially superseded by [ADR-0080](ADR-0080-replace-stellar-solar-with-aneutronic-fusion.md)*
 *Decision date: 2026-11-12*
-*Last updated: 2026-11-12*
+*Last updated: 2026-12-10*
 
-Related documents: [Power System](../power-system.md), [Infrastructure](../infrastructure.md), [Plan](../plan.md), and [Migration Map](../migration-map.md).
+Related documents: [Power System](../power-system.md), [Infrastructure](../infrastructure.md), [Plan](../plan.md), and [Migration Map](../reports/migration-map.md).
 
 ## Context
 
@@ -43,6 +43,6 @@ These approaches create distinct material hooks without fixing recipes: high-tem
 
 ## Affected Design and Related Decisions
 
-- Design documents: [Power System](../power-system.md), [Infrastructure](../infrastructure.md), [Plan](../plan.md), [Documentation Map](../documentation-map.md), and [Migration Map](../migration-map.md).
+- Design documents: [Power System](../power-system.md), [Infrastructure](../infrastructure.md), [Plan](../plan.md), [Documentation Map](../documentation-map.md), and [Migration Map](../reports/migration-map.md).
 - Related ADRs: [ADR-0010](ADR-0010-core-power-distribution-scope.md), [ADR-0011](ADR-0011-hawking-radiation-endgame-generator.md).
-- Supersedes / superseded by: Supersedes the preliminary Phase 3/4 route shortlist from the 2026-11-12 review; does not supersede ADR-0011 or duplicate the Phase 1/2 boundary in ADR-0019.
+- Supersedes / superseded by: Decision item 2's stellar-scale solar route is superseded by [ADR-0080](ADR-0080-replace-stellar-solar-with-aneutronic-fusion.md), which selects aneutronic p-¹¹B fusion as the third Phase 4 route; the Hawking and exergy routes are unchanged. Supersedes the preliminary Phase 3/4 route shortlist from the 2026-11-12 review; does not supersede ADR-0011 or duplicate the Phase 1/2 boundary in ADR-0019.

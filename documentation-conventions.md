@@ -14,9 +14,10 @@ Keep current design, historical decisions, evidence, and product-tree coverage d
 | Current-state design documents | Existing root-level domain documents | State the current intended design, scope, dependencies, and open decisions for the owned domain. |
 | Architecture Decision Records (ADRs) | `adrs/ADR-NNNN-short-title.md` | Preserve one significant decision's context, alternatives, outcome, rationale, and consequences. The index is `adrs/README.md`. |
 | Reusable templates | `templates/design-document.md` and `templates/adr.md` | Provide the required structure for new or migrated documents. |
-| Product-tree coverage ledger | `product-coverage-ledger.md` | Canonical coverage matrix, introduced in Phase 5. Use Markdown tables with stable entry IDs and links to owning design documents. |
+| Product-tree coverage ledger | `reports/product-coverage-ledger.md` | Capability-level coverage matrix, introduced in Phase 5; product-level detail is in the catalog. Use Markdown tables with stable entry IDs and links to owning design documents. |
+| Product catalog | `catalog/` (schema in `catalog/README.md`) | Product-level inventory introduced in Phase 6 under [ADR-0088](adrs/ADR-0088-establish-product-catalog-location-and-schema.md). Domain documents own design intent; after the Phase 6 freeze the catalog owns product identities, IDs, and dependency edges. Validate with `pwsh -File tools/catalog-check.ps1`. |
 | Plans and work checkpoints | `plan.md` and session checkpoints | Track sequence, gates, progress, and handoffs; they do not own domain design. |
-| Reports and comparative analyses | Existing report documents | Provide evidence and recommendations. They do not become approved design merely by being present. |
+| Reports and comparative analyses | `reports/` | Gap analyses, market research, the coverage ledger, and the Phase 1 migration map. Provide evidence and recommendations. They do not become approved design merely by being present. |
 
 Use relative Markdown links between repository documents. ADR IDs are sequential, stable, and never reused. Do not create an ADR for every minor edit; record decisions that materially affect scope, behavior, dependencies, or progression.
 

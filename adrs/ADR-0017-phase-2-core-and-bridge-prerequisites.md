@@ -36,6 +36,6 @@ The T2b2 requirement creates a common cross-domain threshold before the first si
 
 ## Affected Design and Related Decisions
 
-- Design documents: [Research and Progression](../research-progression.md), [Endgame Vision](../endgame-vision.md), [Intermediate Products](../intermediate-products.md), [Power System](../power-system.md), [Infrastructure](../infrastructure.md), [Plan](../plan.md), [Migration Map](../migration-map.md).
+- Design documents: [Research and Progression](../research-progression.md), [Endgame Vision](../endgame-vision.md), [Intermediate Products](../intermediate-products.md), [Power System](../power-system.md), [Infrastructure](../infrastructure.md), [Plan](../plan.md), [Migration Map](../reports/migration-map.md).
 - Related ADRs: [ADR-0007](ADR-0007-rhenium-reaction-dynamics-bridge.md), [ADR-0009](ADR-0009-endgame-assembly-proposals.md), [ADR-0022](ADR-0022-phase-2-bridge-mappings-and-core-dependencies.md).
 - Supersedes / superseded by: Supersedes the T2a first-Core proposal in the current-state research draft; does not supersede ADR-0007.

@@ -1,6 +1,6 @@
 # ADR-0037: Defer the Array's Neutron-Reference Material Selection
 
-*Status: Accepted*
+*Status: Superseded by [ADR-0079](ADR-0079-select-calibration-grade-graphite-array-neutron-reference.md)*
 *Decision date: 2026-11-13*
 *Last updated: 2026-11-13*
 
@@ -38,4 +38,4 @@ The deferral keeps the first-Core material chain bounded while preserving the Ar
 
 - Design documents: [Intermediate Products](../intermediate-products.md), [Endgame Vision](../endgame-vision.md), [Documentation Map](../documentation-map.md), and [Plan](../plan.md).
 - Related ADRs: [ADR-0017](ADR-0017-phase-2-core-and-bridge-prerequisites.md), which requires the Array for the first-Core gate, and [ADR-0022](ADR-0022-phase-2-bridge-mappings-and-core-dependencies.md), which excludes enriched fission fuel as a first-Core prerequisite.
-- Supersedes / superseded by: No prior decision is superseded. This records the safe deferral and guardrails for an input left open under ADR-0017 and ADR-0022.
+- Supersedes / superseded by: Superseded by [ADR-0079](ADR-0079-select-calibration-grade-graphite-array-neutron-reference.md), which selects calibration-grade graphite and preserves the no-enriched-fission-fuel guardrail.
